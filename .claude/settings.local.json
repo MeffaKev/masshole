@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m json.tool)",
+      "Bash(xargs ls -la)",
+      "Bash(xargs -I{} sh -c 'echo \"=== {} ===\" && head -5 {}')",
+      "WebSearch",
+      "Bash(defuddle parse *)",
+      "WebFetch(domain:www.timeout.com)",
+      "WebFetch(domain:en.wiktionary.org)",
+      "Bash(claude --dangerously-skip-permissions -p \"/masshole what's on my schedule today?\")",
+      "Bash(claude -p \"list all available skills you have access to\")",
+      "Bash(mkdir -p /home/ktreanor/.claude/plugins/cache/local/masshole/1.0.0/.claude-plugin)",
+      "Bash(mkdir -p /home/ktreanor/.claude/plugins/cache/local/masshole/1.0.0/skills/masshole)",
+      "Bash(cp /home/ktreanor/.claude/plugins/local-plugins/masshole/skills/masshole/SKILL.md /home/ktreanor/.claude/plugins/cache/local/masshole/1.0.0/skills/masshole/SKILL.md)",
+      "Bash(cp /home/ktreanor/.claude/plugins/local-plugins/masshole/.claude-plugin/plugin.json /home/ktreanor/.claude/plugins/cache/local/masshole/1.0.0/.claude-plugin/plugin.json)",
+      "Bash(cp /home/ktreanor/.claude/plugins/local-plugins/masshole/.claude-plugin/marketplace.json /home/ktreanor/.claude/plugins/cache/local/masshole/1.0.0/.claude-plugin/marketplace.json)",
+      "Bash(claude -p \"list all available skills you have\")",
+      "Bash(claude -p \"list all available skills\")",
+      "Bash(claude *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
